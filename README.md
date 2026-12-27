@@ -1,8 +1,8 @@
 # MEA functional phenotyping
 
-MATLAB code for analysing multi-electrode array (MEA) recordings of neurons over time. It accompanies:
+MATLAB code for analysing microelectrode array (MEA) recordings of neurons over time. It accompanies:
 
-> Simkin D\*, Wafa SMA\*, et al. *Machine Learning Resolves Functional Phenotypes Across Genetically Diverse KCNQ2 Developmental and Epileptic Encephalopathy iPSC Models.* (\*equal contribution)
+> Simkin D\*, Wafa SMA\*, et al. *Machine Learning Resolves Functional Phenotypes Across Genetically Diverse KCNQ2 Developmental and Epileptic Encephalopathy iPSC Models.*
 
 | Step | What it does | Run |
 |---|---|---|
