@@ -1,8 +1,8 @@
 # MEA functional phenotyping
 
-MATLAB code for analysing micro-electrode array (MEA) recordings of neurons over time. It accompanies:
+MATLAB code for analysing multi-electrode array (MEA) recordings of neurons over time. It accompanies:
 
-> Simkin D\*, Wafa SMA\*, et al. *Machine Learning Resolves Functional Phenotypes Across Genetically Diverse KCNQ2 Developmental and Epileptic Encephalopathy iPSC Models.*
+> Simkin D\*, Wafa SMA\*, et al. *Machine Learning Resolves Functional Phenotypes Across Genetically Diverse KCNQ2 Developmental and Epileptic Encephalopathy iPSC Models.* (\*equal contribution)
 
 | Step | What it does | Run |
 |---|---|---|
@@ -358,7 +358,7 @@ A separate classifier is trained for each day:
 
 1. **Split.** With `hold_out = 'line'` and six lines, the classifier trains on five lines and is validated on the sixth, six times over.
 2. **Tune.** Random hyperparameter settings are tried, and the one with the highest mean F1-score across folds is kept.
-3. **Score features.** One final classifier is trained on all wells with those settings. Importance comes from MATLAB's `predictorImportance`.
+3. **Score features.** One final classifier is trained on all wells with those settings. Importance comes from MATLAB's `predictorImportance`, which adds up how much the splits on each feature reduce Gini impurity.
 4. **Scale.** Importance is scaled so that the top feature on each day equals that day's F1-score. Days on which the classifier performs poorly therefore look weaker.
 
 | Hyperparameter | Range tried |
@@ -410,3 +410,8 @@ feature_lists/                 Which features to analyse (steps 2 and 3)
   Step 2: load_groups, test_features
   Step 3: load_groups, cluster_rows, random_settings, train_day
 ```
+
+## Credits
+
+- `sttc.m` is by Tim Sit ([organoids repository](https://github.com/Timothysit/organoids)), translated from C code by Cutts and Eglen (2014), *J Neurosci* 34:14288-14303.
+- `.spk` files are read with [AxionFileLoader](https://github.com/axionbio/AxionFileLoader) by Axion BioSystems.
