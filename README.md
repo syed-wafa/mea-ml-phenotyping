@@ -410,8 +410,3 @@ feature_lists/                 Which features to analyse (steps 2 and 3)
   Step 2: load_groups, test_features
   Step 3: load_groups, cluster_rows, random_settings, train_day
 ```
-
-## Credits
-
-- `sttc.m` is by Tim Sit ([organoids repository](https://github.com/Timothysit/organoids)), translated from C code by Cutts and Eglen (2014), *J Neurosci* 34:14288-14303.
-- `.spk` files are read with [AxionFileLoader](https://github.com/axionbio/AxionFileLoader) by Axion BioSystems.
