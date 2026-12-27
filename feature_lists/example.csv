@@ -1,0 +1,8 @@
+feature,label
+isi_cv_within_bursts,ISI CV within bursts
+spike_count_fano_factor_within_bursts,Spike count Fano factor within bursts
+mean_inter_network_burst_interval,Mean inter-NB interval
+spike_frequency_per_network_burst,Spike frequency per NB
+weighted_spike_frequency_per_network_burst,Weighted spike frequency per NB
+mean_isi,Mean ISI
+mean_sttc,Mean STTC

@@ -1,0 +1,45 @@
+feature,label
+1,Mean firing rate
+2,ISI CV
+3,Network ISI CV
+89,Normalized ISI variance within NBs
+5,Spike count fano factor
+7,# of active electrodes
+8,Weighted mean firing rate
+11,# of bursting electrodes
+12,Mean burst duration
+16,Mean # of spikes per burst
+20,Mean ISI within bursts
+22,Median ISI within bursts
+24,Median/mean ISI within bursts
+26,Mean IBI
+30,Mean burst rate
+32,Normalized burst duration IQR
+34,IBI CV
+36,Burst %
+41,Mean NB rate
+42,Mean NB duration
+46,Mean # of spikes per NB
+50,Mean ISI within NBs
+52,Median ISI within NBs
+54,Median/mean ISI within NBs
+56,ISI CV within NBs
+57,# of NB electrodes
+61,Weighted mean # of spikes per NB
+65,NB %
+67,INBI CV
+68,Normalized NB duration IQR
+69,Normalized cross-correlation AUC
+71,FWHH of normalized cross-correlation
+73,Synchrony index
+74,Kreuz SPIKE distance synchrony
+87,NB peak firing rate
+88,Time to NB peak
+90,Spike count fano factor within NBs
+97,ISI CV within bursts
+98,Spike count fano factor within bursts
+99,Mean INBI
+100,Frequency of spikes per NB
+101,Weighted frequency of spikes per NB
+102,Mean ISI
+103,Spike time tiling coefficient
