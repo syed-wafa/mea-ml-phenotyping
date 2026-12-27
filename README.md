@@ -358,7 +358,7 @@ A separate classifier is trained for each day:
 
 1. **Split.** With `hold_out = 'line'` and six lines, the classifier trains on five lines and is validated on the sixth, six times over.
 2. **Tune.** Random hyperparameter settings are tried, and the one with the highest mean F1-score across folds is kept.
-3. **Score features.** One final classifier is trained on all wells with those settings. Importance comes from MATLAB's `predictorImportance`, which adds up how much the splits on each feature reduce Gini impurity.
+3. **Score features.** One final classifier is trained on all wells with those settings. Importance comes from MATLAB's `predictorImportance`.
 4. **Scale.** Importance is scaled so that the top feature on each day equals that day's F1-score. Days on which the classifier performs poorly therefore look weaker.
 
 | Hyperparameter | Range tried |
